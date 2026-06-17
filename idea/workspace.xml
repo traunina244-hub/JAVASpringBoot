@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7ee382f4-a61d-40c3-80cd-39ad6ec67992" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/main/resources/application.properties" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\BaiduNetdiskDownload\JAVAT\apache-maven-3.6.3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="3EtIhSRCViWPnrVuJ0tosRmaWIJ" />
+  <component name="ProjectViewState">
+    <option name="flattenModules" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.DepartmentMapperTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentMapperTest.getDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentMapperTest.selectAllDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentMapperTest.testAddDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentMapperTest.testDeleteDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentMapperTest.testUpdateDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentServiceTest.getDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.DepartmentServiceTest.testDeleteDepartment.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Notification.DisplayName-DoNotAsk-Lombok plugin&quot;: &quot;Lombok 集成问题&quot;,
+    &quot;Notification.DoNotAsk-Lombok plugin&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.App.executor&quot;: &quot;Run&quot;,
+    &quot;Spring Boot.RbacApplication.executor&quot;: &quot;Run&quot;,
+    &quot;dart.analysis.tool.window.visible&quot;: &quot;false&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/BaiduNetdiskDownload/code/rbac&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;模块&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;run.code.analysis.last.selected.profile&quot;: &quot;pProject Default&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;File.Encoding&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\BaiduNetdiskDownload\code\rbac\src\main\resources" />
+      <recent name="D:\BaiduNetdiskDownload\code\rbac" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\BaiduNetdiskDownload\code\rbac\src\main\resources\cn" />
+      <recent name="D:\BaiduNetdiskDownload\code\rbac\src\main\resources" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="cn.qinkun" />
+      <recent name="cn.wolfcode.mapper" />
+      <recent name="cn.wolfcode" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.App">
+    <configuration name="DepartmentMapperTest.getDepartment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rbac" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.wolfcode.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.wolfcode.mapper" />
+      <option name="MAIN_CLASS_NAME" value="cn.wolfcode.mapper.DepartmentMapperTest" />
+      <option name="METHOD_NAME" value="getDepartment" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DepartmentMapperTest.selectAllDepartment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rbac" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.wolfcode.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.wolfcode.mapper" />
+      <option name="MAIN_CLASS_NAME" value="cn.wolfcode.mapper.DepartmentMapperTest" />
+      <option name="METHOD_NAME" value="selectAllDepartment" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DepartmentMapperTest.testDeleteDepartment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rbac" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.wolfcode.mapper.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.wolfcode.mapper" />
+      <option name="MAIN_CLASS_NAME" value="cn.wolfcode.mapper.DepartmentMapperTest" />
+      <option name="METHOD_NAME" value="testDeleteDepartment" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DepartmentServiceTest.getDepartment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rbac" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.wolfcode.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.wolfcode.service" />
+      <option name="MAIN_CLASS_NAME" value="cn.wolfcode.service.DepartmentServiceTest" />
+      <option name="METHOD_NAME" value="getDepartment" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="DepartmentServiceTest.testDeleteDepartment" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="rbac" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="cn.wolfcode.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="cn.wolfcode.service" />
+      <option name="MAIN_CLASS_NAME" value="cn.wolfcode.service.DepartmentServiceTest" />
+      <option name="METHOD_NAME" value="testDeleteDepartment" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="App" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />
+      <module name="rbac" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="cn.wolfcode.App" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.DepartmentServiceTest.testDeleteDepartment" />
+        <item itemvalue="JUnit.DepartmentServiceTest.getDepartment" />
+        <item itemvalue="JUnit.DepartmentMapperTest.selectAllDepartment" />
+        <item itemvalue="JUnit.DepartmentMapperTest.getDepartment" />
+        <item itemvalue="JUnit.DepartmentMapperTest.testDeleteDepartment" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-fbdcb00ec9e3-intellij.indexing.shared.core-IU-251.23774.435" />
+        <option value="bundled-js-predefined-d6986cc7102b-f27c65a3e318-JavaScript-IU-251.23774.435" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="逻辑" />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="7ee382f4-a61d-40c3-80cd-39ad6ec67992" name="更改" comment="" />
+      <created>1780991564392</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780991564392</updated>
+      <workItem from="1780991566763" duration="2130000" />
+      <workItem from="1781052002141" duration="10059000" />
+      <workItem from="1781064217076" duration="2367000" />
+      <workItem from="1781068729703" duration="1501000" />
+      <workItem from="1781070246873" duration="1296000" />
+      <workItem from="1781071554753" duration="8097000" />
+      <workItem from="1781086112654" duration="28000" />
+      <workItem from="1781100058613" duration="29000" />
+      <workItem from="1781100134839" duration="636000" />
+      <workItem from="1781156861874" duration="9425000" />
+      <workItem from="1781166394760" duration="21000" />
+      <workItem from="1781224932403" duration="10055000" />
+      <workItem from="1781242085382" duration="4050000" />
+      <workItem from="1781247794684" duration="719000" />
+      <workItem from="1781248746050" duration="187000" />
+      <workItem from="1781256823306" duration="64000" />
+      <workItem from="1781260126334" duration="568000" />
+      <workItem from="1781260715606" duration="185000" />
+      <workItem from="1781260924963" duration="238000" />
+      <workItem from="1781263233435" duration="223000" />
+      <workItem from="1781267560337" duration="84000" />
+      <workItem from="1781269255980" duration="133000" />
+      <workItem from="1781318101278" duration="19000" />
+      <workItem from="1781318138934" duration="97000" />
+      <workItem from="1781528341623" duration="2960000" />
+      <workItem from="1781579225679" duration="6000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/cn/wolfcode/App.java</url>
+          <line>8</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
